@@ -1,0 +1,2 @@
+# fedresurs-monitoring
+Мониторинг событий
